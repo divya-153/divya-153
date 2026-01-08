@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi 👋 I'm Divya E
 
-<!--
-**divya-153/divya-153** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineer | Python & Frontend Developer  
+React • JavaScript • HTML • CSS • SQL
 
-Here are some ideas to get you started:
+### 👩‍💻 About Me
+- Passionate about building responsive and user-friendly web applications
+- Experienced in frontend development with React and JavaScript
+- Currently learning Python backend development and full stack concepts
+- Interested in solving real-world problems through technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Technical Skills
+- Languages: Python, Java, JavaScript
+- Frontend: HTML, CSS, React.js, Bootstrap
+- Database: PostgreSQL, MS SQL
+- Tools: Git, GitHub, VS Code
+
+### 📌 Projects
+- Automated Leaf Disease Diagnosis & Fertilizer Prescription (Deep Learning)
+- Task Manager Web App (React)
+- Hotstar Clone (HTML, CSS, JavaScript)
+
+### 🌐 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/divya-esaimurugan-12984325b
+- Portfolio: https://divya-153.github.io/portfolio/
